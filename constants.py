@@ -1,2 +1,7 @@
-SCREEN_WIDTH = 1280
+# Display Window
 SCREEN_HEIGHT = 720
+SCREEN_WIDTH = 1280
+
+# Player Ship Values
+LINE_WIDTH = 2
+PLAYER_RADIUS = 20
